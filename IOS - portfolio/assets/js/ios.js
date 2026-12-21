@@ -94,7 +94,7 @@
   /* ════════════════════════════════════════════════════════════════
      DYNAMIC ISLAND
   ═════════════════════════════════════════════════════════════════ */
-  var ISLAND_IDLE = "AI/ML Engineer @ Honeywell";
+  var ISLAND_IDLE = "AI/ML Engineer @ Scale AI";
   function islandIdle() {
     if (els.islandText) els.islandText.textContent = ISLAND_IDLE;
     if (els.islandGlyph) els.islandGlyph.innerHTML = "";
@@ -222,7 +222,7 @@
       '<div class="glass squircle widget widget--role">' +
         '<p class="widget__eyebrow"><span class="widget__dot widget__dot--green" aria-hidden="true"></span> Now</p>' +
         '<p class="widget__title">AI/ML Engineer</p>' +
-        '<p class="widget__sub">@ Honeywell · Richmond, VA</p>' +
+        '<p class="widget__sub">@ Scale AI · USA</p>' +
       '</div>';
     /* Latest project widget → opens Projects */
     html +=

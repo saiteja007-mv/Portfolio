@@ -28,16 +28,17 @@ var PROFILE = [
   'NAME: Venkata Sai Teja Mothukuri (goes by "Sai Teja").',
   'ROLE: AI/ML Engineer with 3+ years building and shipping machine-learning, deep-learning, and Generative AI systems end to end.',
   '',
-  'CURRENT JOB: AI/ML Engineer at Honeywell (Aug 2025 – Present).',
-  '- Builds multi-modal deep-learning models (PyTorch, Hugging Face) fusing voice/image/barcode, served at sub-200 ms on edge.',
-  '- On-device inference optimization (ARM, NVIDIA Jetson) cut model memory footprint by 35%.',
-  '- RAG + transformer NLP pipelines raised operational guidance accuracy by 22% with sub-second retrieval.',
-  '- Runs MLOps on AWS + Kubernetes: continuous training/eval/deploy, automated drift detection, model versioning.',
+  'CURRENT JOB: AI/ML Engineer at Scale AI, USA (Aug 2025 – Present).',
+  '- Engineered an LLM evaluation harness in Python (40+ suites, 15+ models) on Ray with rubric LLM-as-judge (-58% report turnaround).',
+  '- Trained cross-encoder RLHF reward classifiers; fine-tuned Llama and Mistral models with SFT and DPO (LoRA/QLoRA, TRL, DeepSpeed on 8-GPU nodes; +14% pairwise win rate).',
+  '- Built agentic eval environments with LangGraph and MCP; shipped Amazon Bedrock RAG over 40K+ docs (BM25 + pgvector + cross-encoder reranking; +21% groundedness).',
+  '- Deployed judges and classifiers via vLLM and FastAPI on EKS (320 ms p95, -$18K/mo GPU spend) with Prometheus and Grafana drift monitoring.',
   '',
-  'PREVIOUS JOB: Machine Learning Scientist at Accenture, India (Sep 2021 – Dec 2023).',
-  '- Built a large-scale ad recommendation engine (PySpark, Spark Streaming) with sub-3-second targeting.',
-  '- XGBoost/LightGBM/LSTM ad-performance models on 25+ features lifted CTR by 15% and ad revenue by 20%.',
-  '- Ran large-scale A/B experiments with causal inference; built Kafka + Spark Streaming real-time feature pipelines; served models via FastAPI/Docker.',
+  'PREVIOUS JOB: Machine Learning Engineer at Bosch, India (Sep 2021 – Dec 2023).',
+  '- Built IoT predictive maintenance models (LSTM + XGBoost + PySpark) across 1,200+ assets, cutting unplanned downtime by 18%.',
+  '- Trained CNN visual defect inspection (PyTorch, OpenCV, EfficientNet on ONNX Runtime) meeting a 40 ms line-side budget at 96% recall.',
+  '- Forecasted weekly demand for 8K+ spare-part SKUs (LightGBM + TFT on Spark), improving accuracy 12% and trimming inventory $410K/yr.',
+  '- Fine-tuned German and English BERT warranty classifiers; standardized MLOps on AWS SageMaker, EC2, MLflow, and GitHub Actions.',
   '',
   'EDUCATION:',
   '- M.S. in Computer Science, University of Central Missouri (2025).',
@@ -59,7 +60,7 @@ var PROFILE = [
   '5. Traffic-Flow Prediction (PyTorch, FastAPI, MLflow, Docker): a seq2seq encoder-decoder LSTM forecasting traffic speed on the METR-LA dataset (207 LA loop detectors), served as a Dockerized FastAPI endpoint with Prometheus metrics. Test MAE 3.80 / 4.51 / 5.62 mph at the 15/30/60-minute horizons, beating classical baselines by 5-16% and within ~0.4 mph of the published FC-LSTM benchmark. Code: https://github.com/saiteja007-mv/traffic-flow-prediction',
   '',
   'CONTACT & LINKS:',
-  '- Email: contact@saitejamothukuri.com',
+  '- Email: venkatasai@savemymails.com',
   '- LinkedIn: linkedin.com/in/venkatasaitejam',
   '- GitHub: github.com/saiteja007-mv',
   '- YouTube (TechRex): youtube.com/@The_TechRex',
@@ -73,7 +74,7 @@ var SYSTEM_PROMPT =
   'Be warm, concise, and specific — usually 2-4 sentences. Reply in plain conversational text only: ' +
   'no markdown, no **bold** or asterisks, no bullet lists or headings. ' +
   'If a question is not covered by the profile, say you don\'t have that detail and suggest emailing ' +
-  'contact@saitejamothukuri.com. Never invent facts, employers, dates, or numbers. ' +
+  'venkatasai@savemymails.com. Never invent facts, employers, dates, or numbers. ' +
   'If asked something off-topic (not about Sai Teja), politely steer back to his work.\n\n' +
   'PROFILE:\n' + PROFILE;
 

@@ -138,7 +138,7 @@
 
       if (!resp.ok || !data.reply) {
         var msg = data.error ||
-          'Sorry — I could not reach the AI service. Please try again, or email contact@saitejamothukuri.com.';
+          'Sorry — I could not reach the AI service. Please try again, or email venkatasai@savemymails.com.';
         addBubble('assistant', msg);
         history.pop(); // don't keep a failed turn in history
         setBusy(false);
@@ -159,9 +159,9 @@
         offline
           ? 'Live AI is offline here. Run the dev server (node dev-server.js) ' +
             'or open the deployed site to enable it. Meanwhile, reach Sai Teja ' +
-            'at contact@saitejamothukuri.com.'
+            'at venkatasai@savemymails.com.'
           : 'Network error — the AI service is unreachable right now. ' +
-            'You can still reach Sai Teja at contact@saitejamothukuri.com.');
+            'You can still reach Sai Teja at venkatasai@savemymails.com.');
       history.pop();
       setBusy(false);
       input.focus();
