@@ -31,7 +31,7 @@ module.exports = async function handler(req, res) {
     } else if (err.status === 429) {
       // Free-tier daily request cap reached.
       status = 429;
-      msg = 'The AI assistant has hit its free daily usage limit. Please try again later — or reach Sai Teja directly at contact@saitejamothukuri.com.';
+      msg = 'The AI assistant has hit its free daily usage limit. Please try again later — or reach Sai Teja directly at venkatasai@savemymails.com.';
     } else {
       status = err.status || 500;
       msg = 'Sorry — the AI assistant hit an error. Please try again.';

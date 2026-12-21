@@ -13,15 +13,15 @@ window.PORTFOLIO = {
     availability: "Available for opportunities",
     // 3-paragraph bio EXACT (HTML preserved as in original)
     bio: [
-      "<strong>AI/ML Engineer with 3+ years</strong> building and deploying machine-learning, deep-learning, and Generative AI systems end to end — from experimentation through real-time production inference.",
-      "I train multi-modal deep-learning models (<strong>PyTorch, Hugging Face</strong>) and ship them to real-time edge and cloud inference, build <strong>RAG and transformer-based NLP</strong> pipelines for production, and run the <strong>MLOps</strong> behind them — CI/CD, drift detection, and model versioning on <strong>AWS and Kubernetes</strong>.",
-      "<strong>M.S. in Computer Science</strong> from University of Central Missouri (2025). Currently an <strong>AI/ML Engineer at Honeywell</strong>. I also document the journey on YouTube at <a href=\"https://youtube.com/@The_TechRex\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"fab fa-youtube\"></i> TechRex</a>."
+      "<strong>AI/ML Engineer with 3+ years</strong> building production ML systems, LLM evaluation harnesses, and Generative AI applications end to end.",
+      "I build <strong>LLM evaluation harnesses, RLHF reward models, and SFT/DPO fine-tuning pipelines</strong> (PyTorch, TRL, DeepSpeed), ship <strong>LangGraph/MCP agentic workflows and Bedrock RAG</strong>, and serve models with <strong>vLLM and FastAPI on Kubernetes</strong> — after shipping computer vision, NLP, and forecasting models at Bosch.",
+      "<strong>M.S. in Computer Science</strong> from University of Central Missouri (2025). Currently an <strong>AI/ML Engineer at Scale AI</strong>. I also document the journey on YouTube at <a href=\"https://youtube.com/@The_TechRex\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"fab fa-youtube\"></i> TechRex</a>."
     ]
   },
 
   links: {
-    email: "contact@saitejamothukuri.com",
-    phone: "913-263-4856",
+    email: "venkatasai@savemymails.com",
+    phone: "(913) 899-3174",
     linkedin: "https://www.linkedin.com/in/venkatasaitejam",
     github: "https://github.com/saiteja007-mv",
     techrex: "https://youtube.com/@The_TechRex",
@@ -99,17 +99,17 @@ window.PORTFOLIO = {
     },
     {
       role: "AI/ML Engineer",
-      company: "Honeywell",
-      date: "Aug 2025 – Present · Richmond, VA",
+      company: "Scale AI",
+      date: "Aug 2025 – Present · USA",
       logoType: "fa",
       logoFa: "fas fa-microchip",
-      logoBg: "#ee2724",
-      blurb: "Building multi-modal deep-learning models and shipping them to real-time edge and cloud inference, with the MLOps to keep them running in production.",
+      logoBg: "#111827",
+      blurb: "Building LLM evaluation harnesses, RLHF reward models, SFT/DPO fine-tuning pipelines, agentic eval environments, and production RAG/vLLM serving on AWS and Kubernetes.",
       bullets: [
-        "Multi-modal deep-learning models (PyTorch, Hugging Face) fusing voice/image/barcode, served at sub-200 ms on edge",
-        "On-device inference optimization (ARM, NVIDIA Jetson) → 35% smaller model memory footprint",
-        "RAG + transformer NLP pipelines → +22% operational guidance accuracy at sub-second retrieval",
-        "MLOps on AWS + Kubernetes: continuous training/eval/deploy, automated drift detection, model versioning"
+        "LLM evaluation harness in Python across 40+ benchmark suites &amp; 15+ models on Ray with rubric LLM-as-judge (-58% report turnaround)",
+        "Fine-tuned open-weight Llama/Mistral models with SFT &amp; DPO (LoRA/QLoRA, TRL, DeepSpeed on 8-GPU nodes; +14% pairwise win rate) and cross-encoder RLHF reward classifiers",
+        "Agentic eval environments with LangGraph &amp; MCP tool servers; Amazon Bedrock RAG over 40K+ docs (BM25 + pgvector + cross-encoder reranking; +21% groundedness)",
+        "Served fine-tuned judges/classifiers via vLLM &amp; FastAPI on EKS (320 ms p95, -$18K/mo GPU spend) with Prometheus &amp; Grafana drift monitoring"
       ]
     },
     {
@@ -127,18 +127,18 @@ window.PORTFOLIO = {
       ]
     },
     {
-      role: "Machine Learning Scientist",
-      company: "Accenture",
+      role: "Machine Learning Engineer",
+      company: "Bosch",
       date: "Sep 2021 – Dec 2023 · India",
-      logoType: "img",
-      logoImg: "assets/images/Accenture-Logo.png",
-      logoAlt: "Accenture",
-      blurb: "Built a large-scale ad recommendation engine and the real-time feature pipelines behind it, lifting click-through and ad revenue through rigorous experimentation.",
+      logoType: "fa",
+      logoFa: "fas fa-cogs",
+      logoBg: "#005691",
+      blurb: "Shipped predictive maintenance, CNN visual defect inspection, spare-part forecasting, and multilingual NLP routing across manufacturing lines on AWS SageMaker and ONNX Runtime.",
       bullets: [
-        "Large-scale ad recommendation engine (PySpark, Spark Streaming) with sub-3-second targeting",
-        "XGBoost/LightGBM/LSTM ad-performance models on 25+ features → +15% CTR, +20% ad revenue",
-        "Large-scale A/B experiments with causal inference to validate model impact",
-        "Kafka + Spark Streaming real-time feature pipelines; FastAPI/Docker model serving"
+        "IoT predictive maintenance (LSTM + XGBoost + PySpark) across 1,200+ spindle/conveyor assets → -18% unplanned downtime",
+        "CNN visual defect inspection (PyTorch, OpenCV, EfficientNet on ONNX Runtime) meeting 40 ms line-side budget → 96% defect recall",
+        "Weekly spare-part demand forecasting for 8K+ SKUs (LightGBM + Temporal Fusion Transformer on Spark) → +12% accuracy, -$410K/yr inventory",
+        "Fine-tuned German &amp; English BERT warranty ticket classifiers; standardized MLOps on AWS SageMaker, EC2, MLflow &amp; GitHub Actions"
       ]
     },
     {
@@ -211,8 +211,8 @@ window.PORTFOLIO = {
 
   // ── CONTACT (Messages app) ───────────────────────────────────────────
   contact: {
-    email: "contact@saitejamothukuri.com",
-    phone: "913-263-4856",
+    email: "venkatasai@savemymails.com",
+    phone: "(913) 899-3174",
     linkedin: "https://www.linkedin.com/in/venkatasaitejam",
     github: "https://github.com/saiteja007-mv",
     techrex: "https://youtube.com/@The_TechRex",

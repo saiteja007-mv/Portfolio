@@ -76,7 +76,7 @@
         '<div class="glass ios-card about__facts">' +
           fact("fas fa-graduation-cap", "M.S. Computer Science", "University of Central Missouri · 2025") +
           '<hr class="ios-divider">' +
-          fact("fas fa-microchip", "AI/ML Engineer", "Honeywell · Richmond, VA") +
+          fact("fas fa-microchip", "AI/ML Engineer", "Scale AI · USA") +
           '<hr class="ios-divider">' +
           fact("fab fa-youtube", "Content Creator", "TechRex on YouTube &amp; Instagram") +
         "</div>" +

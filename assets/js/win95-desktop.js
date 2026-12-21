@@ -893,18 +893,18 @@
           '<img class="iep-li-avatar" src="assets/images/Profile photo no bg.png" alt="Sai Teja Mothukuri">' +
           '<div class="iep-li-id">' +
             '<h1>Sai Teja Mothukuri</h1>' +
-            '<p class="iep-li-head">AI/ML Engineer · Deep Learning · Generative AI (RAG/LLM) · MLOps · PyTorch · AWS</p>' +
-            '<p class="iep-li-loc">Richmond, Virginia, United States · <a href="https://www.linkedin.com/in/venkatasaitejam">Contact info</a></p>' +
+            '<p class="iep-li-head">AI/ML Engineer · Generative AI · LLMs & Agentic AI · Production ML Systems</p>' +
+            '<p class="iep-li-loc">Kansas City, Missouri, United States · <a href="https://www.linkedin.com/in/venkatasaitejam">Contact info</a></p>' +
             '<p class="iep-li-conn">500+ connections</p>' +
             '<div class="iep-li-btns"><span class="iep-li-btn iep-li-btn--p">Connect</span><span class="iep-li-btn">Message</span><span class="iep-li-btn">More</span></div>' +
           '</div>' +
         '</div>' +
-        '<div class="iep-li-sec"><h2>About</h2><p>AI/ML Engineer with 3+ years building and deploying machine-learning, deep-learning, and Generative AI systems end to end — from experimentation through real-time production inference. Trains multi-modal deep-learning models (PyTorch, Hugging Face), builds RAG and transformer-based NLP pipelines, and runs the MLOps behind them on AWS and Kubernetes. Master’s in Computer Science from the University of Central Missouri. Documents the journey on YouTube as <a href="https://youtube.com/@The_TechRex">TechRex</a>.</p></div>' +
+        '<div class="iep-li-sec"><h2>About</h2><p>AI/ML Engineer with 3+ years building production ML systems and Generative AI applications. Builds LLM evaluation harnesses, RLHF reward models, SFT/DPO pipelines, LangGraph/MCP agentic workflows, and vLLM/Kubernetes serving at Scale AI after shipping computer vision, NLP, and forecasting models at Bosch. Master’s in Computer Science from the University of Central Missouri. Documents the journey on YouTube as <a href="https://youtube.com/@The_TechRex">TechRex</a>.</p></div>' +
         '<div class="iep-li-sec"><h2>Experience</h2>' +
-          '<p><b>AI/ML Engineer</b> — Honeywell<br><span class="iep-li-muted">Aug 2025 – Present · PyTorch, Hugging Face, AWS, Kubernetes</span></p>' +
-          '<p style="margin-top:8px">Multi-modal deep-learning models served at sub-200 ms on edge; RAG + transformer NLP pipelines (+22% accuracy); MLOps with automated drift detection and model versioning.</p>' +
-          '<p style="margin-top:12px"><b>Machine Learning Scientist</b> — Accenture<br><span class="iep-li-muted">Sep 2021 – Dec 2023 · PySpark, Kafka, XGBoost, FastAPI</span></p>' +
-          '<p style="margin-top:8px">Large-scale ad recommendation engine with sub-3s targeting; XGBoost/LightGBM/LSTM models → +15% CTR, +20% ad revenue; real-time feature pipelines.</p>' +
+          '<p><b>AI/ML Engineer</b> — Scale AI<br><span class="iep-li-muted">Aug 2025 – Present · PyTorch, Ray, SFT/DPO, LangGraph, vLLM, AWS EKS</span></p>' +
+          '<p style="margin-top:8px">LLM evaluation across 40+ suites (-58% turnaround); RLHF reward classifiers &amp; SFT/DPO fine-tuning (+14% win rate); Bedrock RAG (+21% groundedness) &amp; vLLM serving (320 ms p95, -$18K/mo GPU spend).</p>' +
+          '<p style="margin-top:12px"><b>Machine Learning Engineer</b> — Bosch<br><span class="iep-li-muted">Sep 2021 – Dec 2023 · PyTorch, ONNX Runtime, PySpark, AWS SageMaker</span></p>' +
+          '<p style="margin-top:8px">IoT predictive maintenance (-18% downtime), EfficientNet defect inspection (40 ms, 96% recall), 8K+ SKU LightGBM/TFT forecasting (-$410K/yr), and German/English BERT warranty routing.</p>' +
         '</div>' +
         '<div class="iep-li-sec"><h2>Education</h2><p><b>University of Central Missouri</b><br><span class="iep-li-muted">Master of Science — Computer Science</span></p></div>' +
         '<div class="iep-li-sec"><h2>Featured projects</h2><p><a href="https://www.jetir.org/view?paper=JETIR2304580">Multi-Modal Cyberbullying Detection (PyTorch · JETIR)</a> · Intelligent Real-Time Traffic Flow Prediction (LSTM · MLOps)</p></div>' +
