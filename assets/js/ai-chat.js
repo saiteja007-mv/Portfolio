@@ -15,7 +15,7 @@
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function shortModel(id) {
-    // 'nvidia/nemotron-3-nano-30b-a3b:free' -> 'nemotron-3-nano-30b-a3b'
+    // 'nvidia/nemotron-3.5-lightning:free' -> 'nemotron-3.5-lightning'
     return String(id || '').split('/').pop().replace(/:free$/, '');
   }
 
