@@ -1,7 +1,7 @@
 /* ══════════════════════════════════════════════════════════════════
    TEXT-TO-SQL WITH GUARDRAILS — native Win95 app (win-textsql)
    Data sources: Sample DB · Upload CSV · Upload .sql  (all in-browser via sql.js)
-   - NL -> SQL via /api/complete (instruction-following free models)
+   - NL -> SQL via /api/complete (server picks the free model)
    - sqlglot-style guardrail in JS (read-only, single-statement, allowlist)
    - executes on a real SQLite DB in the browser; schema + allowlist are dynamic
 ═══════════════════════════════════════════════════════════════════ */
@@ -10,9 +10,6 @@
 
   var SQLJS_VER = '1.10.3';
   var SQLJS_BASE = 'https://cdn.jsdelivr.net/npm/sql.js@' + SQLJS_VER + '/dist/';
-  // Instruction-following models only — SQL gen needs clean, finished output.
-  // (north-mini-code is a reasoning model: returns content=null, unusable here.)
-  var SQLGEN_MODELS = ['meta-llama/llama-3.3-70b-instruct:free', 'qwen/qwen3-next-80b-a3b-instruct:free'];
   var MAX_ROWS = 5000;
 
   var SAMPLE_SQL =
@@ -196,7 +193,7 @@
     try {
       var resp = await fetch('/api/complete', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: [{ role: 'system', content: sys }, { role: 'user', content: q }], models: SQLGEN_MODELS, max_tokens: 220, temperature: 0 })
+        body: JSON.stringify({ messages: [{ role: 'system', content: sys }, { role: 'user', content: q }], max_tokens: 220, temperature: 0 })
       });
       var data = await resp.json().catch(function () { return {}; });
       if (!resp.ok || !data.reply) { setStatus('⚠ ' + (data.error || 'Could not generate SQL.'), 'err'); return; }
