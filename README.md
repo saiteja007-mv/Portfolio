@@ -69,7 +69,6 @@ Portfolio/
 │   └── images/                 # Logos, profile photos, icons (PNG/SVG/JPG)
 ├── docs/
 │   ├── Certifications/         # PDF/JPG certificates and badges
-│   ├── resume.md               # Markdown resume
 │   ├── AI_RagChatbot_using_AWS.md      # RAG Chatbot project writeup
 │   └── Youtube_content_generation_workflow.md  # YouTube automation writeup
 ├── AWS Domain/                 # DNS configuration CSVs (reference)
