@@ -1,6 +1,6 @@
 # Venkata Sai Teja Portfolio
 
-A modern, fully responsive portfolio website showcasing my skills, projects, and professional journey as a Data Analyst & AI Enthusiast. Deployed on Vercel with a serverless contact form using AWS Lambda and SES.
+A modern, fully responsive portfolio website showcasing my skills, projects, and professional journey as an AI/ML Engineer & AI Enthusiast. Deployed on Vercel with a serverless contact form using AWS Lambda and SES.
 
 🌐 **Live Site:** [saitejamothukuri.com](https://saitejamothukuri.com)
 📺 **YouTube:** [TechRex](https://youtube.com/@The_TechRex)
@@ -164,6 +164,6 @@ This project is open source and available for reference. Feel free to use the co
 
 **Built with ❤️ by Venkata Sai Teja Mothukuri**
 
-*Data Analyst | AI Enthusiast | Content Creator*
+*AI/ML Engineer | AI Enthusiast | Content Creator*
 
 ⭐ Star this repo if you find it helpful!
